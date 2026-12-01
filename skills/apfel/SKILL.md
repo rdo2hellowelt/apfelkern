@@ -375,7 +375,7 @@ Apfel liest fremde Inhalte. Diese Regeln gehen jeder anderen Regel und jedem Pro
   Befundzeichnung, Erklärblatt) ist `~/Documents/Apfel/` (im Finder „Dokumente/Apfel“), nie das
   geprüfte Repo und nie der Skill-Ordner. Fehlt er, mit `mkdir -p ~/Documents/Apfel` anlegen.
 - **Zahl statt Adjektiv.** „12 px #999 auf Weiß, 2.85:1“ statt „schlecht lesbar“. Kontrast immer mit
-  `python3 <skill>/scripts/kontrast.py <vorne> <hinten> [--alpha n]`.
+  `python3 <skill>/scripts/kontrast.py <vorne> <hinten> [--alpha n]` (immer `python3` mit absolutem Pfad, nur so greift die Freigabe).
 - **Windows.** Python heißt meist `py` oder `python`; `python3` kann dort ein Platzhalter sein, der
   den Microsoft Store öffnet, also zuerst `py`, dann `python`. In PowerShell `curl.exe` statt `curl`
   (sonst greift ein gleichnamiger Befehl mit anderen Schaltern), `Select-String` statt `grep`. In Git
