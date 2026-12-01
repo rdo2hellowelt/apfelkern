@@ -52,3 +52,4 @@
   Sitzung; danach die Regel „Befehle so, dass die Freigaben greifen“.
 - **03.11.2026, erste Fassung:** Prüfpunkte in drei Baugruppen, drei Stände mit Rangfolge, Zitate aus
   den HIG nur über `curl`, `scripts/kontrast.py` und `evals/evals.json`.
+- 01.12.2026: Abschnitt „Sicherheit“ (Prompt-Injection, feste Befehlsformen, keine Geheimnisse, Dialog nur ansehen, HTML escapen); Repo-Profil nur als Daten; nie pushen.
